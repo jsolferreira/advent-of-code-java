@@ -2,8 +2,6 @@ package org.example.aoc.aoc2015;
 
 import org.example.aoc.utils.Pair;
 
-import java.util.regex.Pattern;
-
 class Day12 extends AoC2015Day<String> {
 
     @Override
@@ -49,6 +47,7 @@ class Day12 extends AoC2015Day<String> {
     }
 
     private Pair<Integer, Integer> dive(String input, int pos) {
+
         int total = 0;
         int n = 0;
         int number = 0;
@@ -79,7 +78,7 @@ class Day12 extends AoC2015Day<String> {
             if (c == '}') {
                 Pair<Integer, Integer> p = dive(input, i - 1);
                 total += p.left();
-                i =  p.right();
+                i = p.right();
             } else if (c == '{') {
 
                 return new Pair<>(redFound ? 0 : total, i);
