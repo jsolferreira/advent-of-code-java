@@ -10,6 +10,7 @@ import org.example.aoc.aoc2022.AoC2022;
 import org.example.aoc.aoc2023.AoC2023;
 import org.example.aoc.aoc2024.AoC2024;
 import org.example.aoc.aoc2025.AoC2025;
+import org.example.aoc.aoc2026.AoC2026;
 import org.example.base.result.ResultsPrinter;
 import org.example.base.result.YearResult;
 import org.example.cli.Cli;
@@ -22,17 +23,18 @@ import java.util.Optional;
 
 public class AoCRunner {
 
-    private static final Map<String, Class<? extends AoCYear>> classes = Map.of(
-            "2015", AoC2015.class,
-            "2016", AoC2016.class,
-            "2017", AoC2017.class,
-            "2019", AoC2019.class,
-            "2020", AoC2020.class,
-            "2021", AoC2021.class,
-            "2022", AoC2022.class,
-            "2023", AoC2023.class,
-            "2024", AoC2024.class,
-            "2025", AoC2025.class
+    private static final Map<String, Class<? extends AoCYear>> classes = Map.ofEntries(
+            Map.entry("2015", AoC2015.class),
+            Map.entry("2016", AoC2016.class),
+            Map.entry("2017", AoC2017.class),
+            Map.entry("2019", AoC2019.class),
+            Map.entry("2020", AoC2020.class),
+            Map.entry("2021", AoC2021.class),
+            Map.entry("2022", AoC2022.class),
+            Map.entry("2023", AoC2023.class),
+            Map.entry("2024", AoC2024.class),
+            Map.entry("2025", AoC2025.class),
+            Map.entry("2026", AoC2026.class)
     );
 
     private AoCRunner() {
